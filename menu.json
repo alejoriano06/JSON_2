@@ -1,0 +1,19 @@
+[
+    {
+        "platillo" : "bandeja paisa",
+        "tipo" : "ejecutivo",
+        "precio" : 34000
+    },
+
+    {
+        "platillo" : "trucha a la marinera",
+        "tipo" : "especial",
+        "precio" : 52000
+    },
+
+    {
+        "platillo" : "sopa de ajiaco",
+        "tipo" : "almuerzo casero",
+        "precio" : 18000
+    }
+]
